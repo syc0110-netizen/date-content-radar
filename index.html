@@ -1688,38 +1688,45 @@
       menu: ["파히타&타코 세트(2인) — 둘이 나눠 먹기 좋은 구성(4.2만원)", "통새우타코·포크타코 — 한 개씩 고르는 타코(각 5,500원)", "갓 엔칠라다 — 2.5만원"],
       hashtags: ["#용리단길", "#타코", "#멕시칸"], meta: { mealType: "점심~저녁", priceRange: "2인 4~5만원", reservation: "캐치테이블 예약 가능·주차 불가, 라스트오더 20:30" },
       sourceUrl: "https://www.diningcode.com/profile.php?rid=KFDmuaGw2Uev",
-      tags: { foodie: 1, explorer: 2, alcohol: 1 } }
+      tags: { foodie: 1, explorer: 2, alcohol: 1 } },
+    { id: "seongbuk-naengmyeon", kind: "restaurant", category: "성북동냉면갈비찜", region: "성북·한성대권", emoji: "🍜",
+      title: "성북동면옥집", tagline: "조용한 성북동 골목에서 오래 사랑받아온 냉면·갈비찜집",
+      desc: "성북구 대사관로에 자리한 동네 터줏대감 같은 면옥. 새콤달콤한 냉면과 육수가 단골들의 이유이고, 갈비찜과 오색만두를 곁들이면 둘이 든든하게 나눠 먹기 좋아요. 식사 후 성북동 한옥·미술관 골목 산책으로 이어가기 좋은 동선이에요.",
+      menu: ["냉면 — 대표 메뉴, 육수가 특히 호평", "왕갈비찜(미) — 나눠 먹기 좋은 메인(5.9만원)", "오색만두 — 곁들임(1.2만원)·모듬전(3.5만원)"],
+      hashtags: ["#성북동", "#냉면", "#갈비찜"], meta: { mealType: "점심~저녁", priceRange: "2인 4~8만원", reservation: "웨이팅 있을 수 있음·매일 11:00~22:00(라스트오더 21:20)" },
+      sourceUrl: "https://hotplacehunter.co.kr/?p=61471",
+      tags: { foodie: 2, healer: 1, culture: 1 } }
   ];
   var RESTAURANT_BY_ID = {};
   RESTAURANT_POOL.forEach(function (item) { RESTAURANT_BY_ID[item.id] = item; });
 
   // ---------- couple matching: ticketing-deadline alerts (exhibitions + concerts, web-researched) ----------
   var TICKET_ALERTS = [
-    { id: "concert-teentop-2026-live", kind: "concert", emoji: "🎤",
-      title: "2026 TEEN TOP 단독 콘서트 〈WE GONNA ROCK IT… X 3 LIVE〉", venue: "NOL 씨어터 합정 동양생명홀", region: "홍대·마포권",
-      dateRange: "2026-11-14 ~ 2026-11-15", bookingOpensOn: "2026-10-12", expiresOn: "2026-10-12",
-      summary: "틴탑 단독 콘서트 — 10/12(월) 11:00·19:00 두 차례 NOL 티켓 예매 오픈(회차별 대상은 예매처 공지 확인 필요). 공연은 11/14(토) 18시, 11/15(일) 17시",
-      link: "https://x.com/TEEN_TOP/status/2105905808601145829", urgent: true, tags: { culture: 2, activity: 1 } },
-    { id: "concert-ailee-i-am-we-are", kind: "concert", emoji: "🎸",
-      title: "2026 AILEE BAND 'I AM : WE ARE' in SEOUL", venue: "NOL 씨어터 합정 동양생명홀", region: "홍대·마포권",
-      dateRange: "2026-11-21", bookingOpensOn: "2026-10-13", expiresOn: "2026-10-14",
-      summary: "에일리 밴드 사운드 콘서트 — 예매 오픈이 10/13(화) 20:00 또는 10/14(수) 09:00로 출처마다 달라 NOL 티켓 공지 확인 필요",
-      link: "https://nol.yanolja.com/ticket/genre/concert", urgent: true, tags: { culture: 2, alcohol: 1 } },
-    { id: "exhibition-mmca-conceptual-art", kind: "exhibition", emoji: "💭",
-      title: "이것은 개념미술이 (아니)다", venue: "국립현대미술관 서울", region: "종로·북촌권",
-      dateRange: "2026-06-19 ~ 2026-10-11", bookingOpensOn: null, expiresOn: "2026-10-11",
-      summary: "한국 개념미술의 흐름을 짚는 기획전 — 10/11(일)이 마지막 날, 북촌·삼청동 산책과 묶기 좋아요",
-      link: "https://www.newsis.com/view/NISX20260618_0003674429", urgent: true, tags: { culture: 2, explorer: 1 } },
-    { id: "exhibition-martin-parr-semaphoto", kind: "exhibition", emoji: "📸",
-      title: "마틴 파: We Are Martin Parr", venue: "서울시립 사진미술관 (도봉구 창동)", region: "도봉·창동권",
-      dateRange: "2026-07-16 ~ 2026-10-18", bookingOpensOn: null, expiresOn: "2026-10-18",
-      summary: "매그넘 사진작가 마틴 파 회고전 — 10/18(일) 관람 마감. 관람료·예약 여부는 미술관 공지 확인 필요",
-      link: "https://news.seoul.go.kr/culture/archives/tag/%ec%84%9c%ec%9a%b8%ec%8b%9c%eb%a6%bd%ec%82%ac%ec%a7%84%eb%af%b8%ec%88%a0%ea%b4%80", urgent: true, tags: { culture: 2, popup: 1 } },
-    { id: "exhibition-yooyoungkuk-sema", kind: "exhibition", emoji: "⛰️",
-      title: "유영국: 산은 내 안에 있다", venue: "서울시립미술관 서소문본관", region: "종로·중구권",
-      dateRange: "2026-05-19 ~ 2026-10-25", bookingOpensOn: null, expiresOn: "2026-10-25",
-      summary: "탄생 110주년 기념 역대 최대 규모 회고전 — 10/25(일) 관람 마감, 덕수궁 돌담길 산책과 묶기 좋아요",
-      link: "https://view.asiae.co.kr/article/2026051907342731667", urgent: false, tags: { culture: 2, healer: 1 } }
+    { id: "concert-peppertones-overdrive-2026", kind: "concert", emoji: "🎸",
+      title: "2026 PEPPERTONES CONCERT 'OVERDRIVE'", venue: "블루스퀘어 우리WON뱅킹홀", region: "용산·한남권",
+      dateRange: "2026-12-11 ~ 2026-12-13", bookingOpensOn: "2026-10-27", expiresOn: "2026-10-27",
+      summary: "페퍼톤스 연말 단독 콘서트 — 10/27(화) 20:00 NOL 티켓 예매 오픈. 공연은 12/11(금) 19:30, 12/12(토) 18시, 12/13(일) 17시, 전석 13.2만원·회차당 1인 4매",
+      link: "https://nol.yanolja.com/ticket/products/26015370", urgent: true, tags: { culture: 2, activity: 1 } },
+    { id: "concert-jaurim-midnight-express-2026", kind: "concert", emoji: "🌙",
+      title: "자우림 단독 콘서트 〈MIDNIGHT EXPRESS 2026-2027〉 - 서울", venue: "올림픽공원 올림픽홀", region: "송파·잠실권",
+      dateRange: "공연일은 예매처 공지 확인 필요", bookingOpensOn: "2026-10-27", expiresOn: "2026-10-27",
+      summary: "자우림 연말 단독 공연 서울 회차 — NOL 티켓 오픈 예정 목록 기준 10/27(화) 16:00 예매 오픈(단독판매). 공연 날짜·가격은 상세 공지 확인 필요",
+      link: "https://nol.yanolja.com/ticket/display/upcoming?genre=concert", urgent: true, tags: { culture: 2, alcohol: 1 } },
+    { id: "exhibition-banksy-still-here", kind: "exhibition", emoji: "🎨",
+      title: "뱅크시 : Still Here", venue: "더현대 서울", region: "영등포·여의도권",
+      dateRange: "2026-07-22 ~ 2026-11-03", bookingOpensOn: null, expiresOn: "2026-11-03",
+      summary: "뱅크시 특별전 — 11/3(화) 관람 마감. 평일 입장 마감 19:00, 성인 2.3만원(판매처별 상이). 여의도 한강 산책과 묶기 좋아요",
+      link: "https://kr.trip.com/guide/events/banksy-still-here.html", urgent: true, tags: { culture: 2, popup: 2 } },
+    { id: "exhibition-kimheecheon-moles", kind: "exhibition", emoji: "🕹️",
+      title: "김희천: 두더지들", venue: "서울시립 서서울미술관", region: "금천·서남권",
+      dateRange: "2026-08-20 ~ 2026-11-08", bookingOpensOn: null, expiresOn: "2026-11-08",
+      summary: "게임·AI 영상·사진 등 120여 점의 미디어 작가전 — 11/8(일) 관람 마감. 관람 시간·휴관일은 미술관 공지 확인 필요",
+      link: "https://view.asiae.co.kr/article/2026082115303134680", urgent: true, tags: { culture: 2, ott: 1, explorer: 1 } },
+    { id: "exhibition-leeum-inside-other-spaces", kind: "exhibition", emoji: "🌀",
+      title: "다른 공간 안으로: 여성 작가들의 공감각적 환경 1956–1976", venue: "리움미술관", region: "용산·한남권",
+      dateRange: "2026-05-05 ~ 2026-11-29", bookingOpensOn: null, expiresOn: "2026-11-29",
+      summary: "빛·소리·색으로 된 공간에 직접 들어가 체험하는 몰입형 환경 작품전 — 11/29(일) 관람 마감, 한남동 산책과 묶기 좋아요",
+      link: "https://www.fnnews.com/news/202605071840035329", urgent: false, tags: { culture: 2, healer: 1 } }
   ];
 
   // ---------- couple matching: shared scoring/picking helper (courses + restaurants) ----------
