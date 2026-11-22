@@ -1836,13 +1836,6 @@
 
   // ---------- couple matching: restaurant pool (specific real venues, web-researched) ----------
   var RESTAURANT_POOL = [
-    { id: "yeouido-steak", kind: "restaurant", category: "여의도스테이크", region: "영등포·여의도권", emoji: "🥩",
-      title: "르뵈프 여의도", tagline: "여의도에서 즐기는 정통 스테이크하우스",
-      desc: "여의도 직장인들 사이에서 스테이크 맛집으로 꼽히는 곳. 두툼한 스테이크와 사이드가 알차게 나와 기념일 저녁 자리로도 무난해요.",
-      menu: ["안심·등심 스테이크 — 두툼하게 구워내는 시그니처", "곁들임 사이드 — 매쉬드포테이토·그릴 야채"],
-      hashtags: ["#여의도맛집", "#스테이크", "#기념일"], meta: { mealType: "저녁", priceRange: "1인 5~8만원", reservation: "주말 예약 권장" },
-      sourceUrl: "https://www.diningcode.com/list.dc?query=%EC%97%AC%EC%9D%98%EB%8F%84+%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC",
-      tags: { foodie: 2, alcohol: 1 } },
     { id: "seongsu-izakaya", kind: "restaurant", category: "성수이자카야", region: "성수·왕십리권", emoji: "🍢",
       title: "아키야마", tagline: "정성스러운 안주가 술과 잘 어울리는 성수 이자카야",
       desc: "해물크림짬뽕이 시그니처인 성수동 이자카야. 깔끔한 플레이팅과 정갈한 안주로 방문자들 사이에서 평이 좋아요.",
@@ -1975,38 +1968,45 @@
       menu: ["깻잎 크림 뇨끼 — 후기에서 자주 언급되는 메뉴(2.6만원)", "불고기 감자채전 — 2.5만원", "숯불 육회 — 2.3만원", "문어 카르파치오 — 가격은 매장 확인 필요"],
       hashtags: ["#익선동", "#한옥주점", "#전통주"], meta: { mealType: "저녁", priceRange: "2인 5~8만원(가격 변동 가능)", reservation: "캐치테이블·전화 예약 가능, 주말 저녁 대기 있을 수 있음" },
       sourceUrl: "https://polle.com/place/3LHVt0/%EC%9D%B5%EC%84%A0%EB%B0%98%EC%A3%BC",
-      tags: { alcohol: 2, foodie: 2, culture: 1 } }
+      tags: { alcohol: 2, foodie: 2, culture: 1 } },
+    { id: "seogyo-lasagneria", kind: "restaurant", category: "서교동라자냐", region: "홍대·마포권", emoji: "🧀",
+      title: "카밀로 라자네리아", tagline: "작은 오픈키친에서 구워내는 서교동 라자냐 전문점",
+      desc: "동교로 골목(마포구 동교로12길 41)에 있는 라자냐 전문 이탈리안 식당. 라구 소스를 켜켜이 쌓아 구운 라자냐가 간판 메뉴이고, 주방이 열려 있어 요리하는 모습을 보며 기다리는 재미가 있어요. 자리가 많지 않아 미리 예약하고 가는 편이 마음 편해요.",
+      menu: ["에밀리아나 라자냐 — 라구 소스로 만든 대표 메뉴(리뷰 기준 1.9~2만원)", "바질 아뇰로띠 — 속을 채운 생면 파스타(리뷰 기준 2만원)", "몬타냐·멜란자네 — 화이트소스·버섯 / 호박·가지 라자냐(현재 가격은 매장 확인 필요)"],
+      hashtags: ["#서교동", "#라자냐", "#생면파스타"], meta: { mealType: "점심~저녁(영업시간 매장 확인 필요)", priceRange: "1인 2~3만원", reservation: "좌석이 적어 예약 권장" },
+      sourceUrl: "https://polle.com/place/4rYpS2/%EC%B9%B4%EB%B0%80%EB%A1%9C%20%EB%9D%BC%EC%9E%90%EB%84%A4%EB%A6%AC%EC%95%84",
+      tags: { foodie: 2, alcohol: 1, healer: 1 } }
   ];
   var RESTAURANT_BY_ID = {};
   RESTAURANT_POOL.forEach(function (item) { RESTAURANT_BY_ID[item.id] = item; });
 
   // ---------- couple matching: ticketing-deadline alerts (exhibitions + concerts, web-researched) ----------
   var TICKET_ALERTS = [
-    { id: "concert-peppertones-overdrive-2026", kind: "concert", emoji: "🎸",
-      title: "2026 PEPPERTONES CONCERT 'OVERDRIVE'", venue: "블루스퀘어 우리WON뱅킹홀", region: "용산·한남권",
-      dateRange: "2026-12-11 ~ 2026-12-13", bookingOpensOn: "2026-10-27", expiresOn: "2026-10-27",
-      summary: "페퍼톤스 연말 단독 콘서트 — 10/27(화) 20:00 NOL 티켓 예매 오픈. 공연은 12/11(금) 19:30, 12/12(토) 18시, 12/13(일) 17시, 전석 13.2만원·회차당 1인 4매",
-      link: "https://nol.yanolja.com/ticket/products/26015370", urgent: true, tags: { culture: 2, activity: 1 } },
-    { id: "concert-jaurim-midnight-express-2026", kind: "concert", emoji: "🌙",
-      title: "자우림 단독 콘서트 〈MIDNIGHT EXPRESS 2026-2027〉 - 서울", venue: "올림픽공원 올림픽홀", region: "송파·잠실권",
-      dateRange: "공연일은 예매처 공지 확인 필요", bookingOpensOn: "2026-10-27", expiresOn: "2026-10-27",
-      summary: "자우림 연말 단독 공연 서울 회차 — NOL 티켓 오픈 예정 목록 기준 10/27(화) 16:00 예매 오픈(단독판매). 공연 날짜·가격은 상세 공지 확인 필요",
-      link: "https://nol.yanolja.com/ticket/display/upcoming?genre=concert", urgent: true, tags: { culture: 2, alcohol: 1 } },
-    { id: "exhibition-banksy-still-here", kind: "exhibition", emoji: "🎨",
-      title: "뱅크시 : Still Here", venue: "더현대 서울", region: "영등포·여의도권",
-      dateRange: "2026-07-22 ~ 2026-11-03", bookingOpensOn: null, expiresOn: "2026-11-03",
-      summary: "뱅크시 특별전 — 11/3(화) 관람 마감. 평일 입장 마감 19:00, 성인 2.3만원(판매처별 상이). 여의도 한강 산책과 묶기 좋아요",
-      link: "https://kr.trip.com/guide/events/banksy-still-here.html", urgent: true, tags: { culture: 2, popup: 2 } },
-    { id: "exhibition-kimheecheon-moles", kind: "exhibition", emoji: "🕹️",
-      title: "김희천: 두더지들", venue: "서울시립 서서울미술관", region: "금천·서남권",
-      dateRange: "2026-08-20 ~ 2026-11-08", bookingOpensOn: null, expiresOn: "2026-11-08",
-      summary: "게임·AI 영상·사진 등 120여 점의 미디어 작가전 — 11/8(일) 관람 마감. 관람 시간·휴관일은 미술관 공지 확인 필요",
-      link: "https://view.asiae.co.kr/article/2026082115303134680", urgent: true, tags: { culture: 2, ott: 1, explorer: 1 } },
+    { id: "concert-kimjunsu-chuldo-2026", kind: "concert", emoji: "🎤",
+      title: "2026 김준수 콘서트 〈준수한 판 : 출도〉", venue: "월드케이팝센터(티켓 캘린더 기준 — 예매처에서 확인 필요)", region: "공연장 확인 필요",
+      dateRange: "2026-12-30 (회차·시간은 예매처 확인 필요)", bookingOpensOn: "2026-11-24", expiresOn: "2026-11-24",
+      summary: "김준수 연말 콘서트 — 11/24(화) 11:00 NOL 티켓 단독 예매 오픈. 티켓 캘린더 기준 13만원. 12/18~20 'XIA 뮤지컬 콘서트'와는 다른 공연이니 헷갈리지 마세요",
+      link: "https://nol.yanolja.com/ticket/display/upcoming", urgent: true, tags: { culture: 2 } },
+    { id: "concert-theboyz-zeneration3-2026", kind: "concert", emoji: "💫",
+      title: "THE BOYZ CONCERT : ZENERATION Ⅲ", venue: "올림픽공원 KSPO DOME", region: "송파·잠실권",
+      dateRange: "2026-12-24 ~ 2026-12-27", bookingOpensOn: "2026-11-25", expiresOn: "2026-11-25",
+      summary: "더보이즈 9인 완전체 연말 콘서트 — 멜론티켓 단독, 일반예매 11/25(수) 20:00 (팬클럽 선예매 11/23·24 20:00). 공연 12/24 19:30, 12/25 18시, 12/26 17시, 12/27 16시",
+      link: "https://x.com/officl_theboyz/status/2122192974503461060", urgent: true, tags: { culture: 2, activity: 1 } },
+    { id: "concert-wendywander-seoul-2027", kind: "concert", emoji: "🎶",
+      title: "THE HOUSE OF Wendy Wander 2026-2027 ASIA TOUR IN SEOUL", venue: "공연장 미정 — 예매처에서 확인 필요", region: "공연장 확인 필요",
+      dateRange: "2027-01-16 (블로그 기준 — 예매처 확인 필요)", bookingOpensOn: "2026-11-26", expiresOn: "2026-11-26",
+      summary: "밴드 웬디 완더 내한공연 — 11/26(목) 18:00 NOL 티켓 단독 오픈. 공연일·가격(블로그상 6.6만원)은 공식 상세페이지에서 확인 필요",
+      link: "https://nol.yanolja.com/ticket/display/upcoming", urgent: true, tags: { culture: 2, explorer: 1 } },
     { id: "exhibition-leeum-inside-other-spaces", kind: "exhibition", emoji: "🌀",
       title: "다른 공간 안으로: 여성 작가들의 공감각적 환경 1956–1976", venue: "리움미술관", region: "용산·한남권",
       dateRange: "2026-05-05 ~ 2026-11-29", bookingOpensOn: null, expiresOn: "2026-11-29",
-      summary: "빛·소리·색으로 된 공간에 직접 들어가 체험하는 몰입형 환경 작품전 — 11/29(일) 관람 마감, 한남동 산책과 묶기 좋아요",
-      link: "https://www.fnnews.com/news/202605071840035329", urgent: false, tags: { culture: 2, healer: 1 } }
+      summary: "빛·소리·색으로 된 공간에 직접 들어가 체험하는 몰입형 환경 작품전 — 11/29(일) 관람 마감, 이번 주말이 마지막! 한남동 산책과 묶기 좋아요",
+      link: "https://www.fnnews.com/news/202605071840035329", urgent: true, tags: { culture: 2, healer: 1 } },
+    { id: "exhibition-mmca-artist-of-the-year-2026", kind: "exhibition", emoji: "🏆",
+      title: "올해의 작가상 2026", venue: "국립현대미술관 서울관", region: "종로·북촌권",
+      dateRange: "2026-07-24 ~ 2026-12-06", bookingOpensOn: null, expiresOn: "2026-12-06",
+      summary: "이해민선·이정우·전현선·홍진훤(최종 수상) 4인 신작전 — 12/6(일) 관람 마감. 관람료 2천원, 수·토요일은 21시까지 열어 저녁 데이트로도 좋아요",
+      link: "https://www.newsis.com/view/NISX20260723_0003720709", urgent: true, tags: { culture: 2, healer: 1 } }
   ];
 
   // ---------- couple matching: shared scoring/picking helper (courses + restaurants) ----------
