@@ -1836,13 +1836,6 @@
 
   // ---------- couple matching: restaurant pool (specific real venues, web-researched) ----------
   var RESTAURANT_POOL = [
-    { id: "seongsu-izakaya", kind: "restaurant", category: "성수이자카야", region: "성수·왕십리권", emoji: "🍢",
-      title: "아키야마", tagline: "정성스러운 안주가 술과 잘 어울리는 성수 이자카야",
-      desc: "해물크림짬뽕이 시그니처인 성수동 이자카야. 깔끔한 플레이팅과 정갈한 안주로 방문자들 사이에서 평이 좋아요.",
-      menu: ["해물크림짬뽕 — 시그니처 메뉴", "제철 안주 모둠 — 술과 곁들이기 좋은 구성"],
-      hashtags: ["#성수맛집", "#이자카야", "#안주"], meta: { mealType: "저녁", priceRange: "2인 6~9만원", reservation: "예약 권장" },
-      sourceUrl: "https://www.diningcode.com/profile.php?rid=J2lyHoV8zFfi",
-      tags: { alcohol: 2, foodie: 1, popup: 1 } },
     { id: "hongdae-brunch", kind: "restaurant", category: "홍대브런치", region: "홍대·마포권", emoji: "🥐",
       title: "도트블랭킷 연남점", tagline: "분위기와 비주얼을 모두 챙긴 연남동 브런치",
       desc: "홍대입구역에서 도보로 갈 수 있는 연남동 브런치 카페. 플레이팅이 예쁘게 나와 사진 남기기도 좋아요.",
@@ -1975,18 +1968,35 @@
       menu: ["에밀리아나 라자냐 — 라구 소스로 만든 대표 메뉴(리뷰 기준 1.9~2만원)", "바질 아뇰로띠 — 속을 채운 생면 파스타(리뷰 기준 2만원)", "몬타냐·멜란자네 — 화이트소스·버섯 / 호박·가지 라자냐(현재 가격은 매장 확인 필요)"],
       hashtags: ["#서교동", "#라자냐", "#생면파스타"], meta: { mealType: "점심~저녁(영업시간 매장 확인 필요)", priceRange: "1인 2~3만원", reservation: "좌석이 적어 예약 권장" },
       sourceUrl: "https://polle.com/place/4rYpS2/%EC%B9%B4%EB%B0%80%EB%A1%9C%20%EB%9D%BC%EC%9E%90%EB%84%A4%EB%A6%AC%EC%95%84",
-      tags: { foodie: 2, alcohol: 1, healer: 1 } }
+      tags: { foodie: 2, alcohol: 1, healer: 1 } },
+    { id: "yeonhui-sukiyaki", kind: "restaurant", category: "연희동스키야키", region: "연희·서대문권", emoji: "🍲",
+      title: "유우 연희동본점", tagline: "다다미 느낌 목조 공간에서 끓여 먹는 간토식 스키야키·샤브샤브",
+      desc: "연희동 주택가 골목에 있는 스키야키·샤브샤브 전문점. 달큰한 간장 육수에 와규와 채소를 익혀 날달걀 노른자에 찍어 먹는 간토식 스키야키가 대표이고, 오래 우린 육수로 내는 샤브샤브도 인기예요. 사케병이 진열된 나무 인테리어라 추운 날 둘이 전골 하나 놓고 천천히 대화하기 좋아요.",
+      menu: ["화우 스키야키 — 와규와 채소를 간장 육수에 익혀 노른자에 찍어 먹는 대표 메뉴", "샤브샤브 — 여러 재료로 오래 우린 육수가 특징", "타다끼 — 후기에서 스키야키와 함께 자주 곁들이는 메뉴"],
+      hashtags: ["#연희동", "#스키야키", "#전골데이트"], meta: { mealType: "점심~저녁", priceRange: "1인 약 2.5만원(예약 사이트 예산 기준·메뉴별 가격은 매장 확인 필요)", reservation: "평일에도 예약이 차는 편이라 예약 권장·월요일 휴무(토 11:30~14:30, 16:30~21:30)" },
+      sourceUrl: "https://www.sidae.com/article/2026102510563096745",
+      tags: { foodie: 2, healer: 1, alcohol: 1 } }
   ];
   var RESTAURANT_BY_ID = {};
   RESTAURANT_POOL.forEach(function (item) { RESTAURANT_BY_ID[item.id] = item; });
 
   // ---------- couple matching: ticketing-deadline alerts (exhibitions + concerts, web-researched) ----------
   var TICKET_ALERTS = [
-    { id: "concert-kimjunsu-chuldo-2026", kind: "concert", emoji: "🎤",
-      title: "2026 김준수 콘서트 〈준수한 판 : 출도〉", venue: "월드케이팝센터(티켓 캘린더 기준 — 예매처에서 확인 필요)", region: "공연장 확인 필요",
-      dateRange: "2026-12-30 (회차·시간은 예매처 확인 필요)", bookingOpensOn: "2026-11-24", expiresOn: "2026-11-24",
-      summary: "김준수 연말 콘서트 — 11/24(화) 11:00 NOL 티켓 단독 예매 오픈. 티켓 캘린더 기준 13만원. 12/18~20 'XIA 뮤지컬 콘서트'와는 다른 공연이니 헷갈리지 마세요",
-      link: "https://nol.yanolja.com/ticket/display/upcoming", urgent: true, tags: { culture: 2 } },
+    { id: "concert-xia-musical-vol9-2026", kind: "concert", emoji: "🎻",
+      title: "2026 XIA Musical Concert with Orchestra Vol.9", venue: "티켓링크 라이브 아레나(티켓 캘린더 기준 — 예매처에서 확인 필요)", region: "송파·잠실권",
+      dateRange: "2026-12-18 ~ 2026-12-20", bookingOpensOn: "2026-11-25", expiresOn: "2026-11-25",
+      summary: "김준수 오케스트라 뮤지컬 콘서트 — 11/25(수) 20:00 NOL 티켓 일반예매 오픈. 공연 12/18 19:30, 12/19 18시, 12/20 17시. 12/30 '준수한 판 : 출도'(11/24 오픈 완료)와는 다른 공연이에요",
+      link: "https://ticketmate.kr/ko/concerts/c4d8878a-5841-4cac-a247-f5736e230f73", urgent: true, tags: { culture: 2 } },
+    { id: "concert-jangminho-hosijeol-seoul-2026", kind: "concert", emoji: "🎄",
+      title: "2026 장민호 전국투어 콘서트 '호시절：호(好)캉스' [서울]", venue: "세종대학교 대양홀", region: "광진·건대권",
+      dateRange: "2026-12-25 ~ 2026-12-27", bookingOpensOn: "2026-11-26", expiresOn: "2026-11-26",
+      summary: "장민호 연말 서울 공연 — 11/26(목) 20:00 YES24 예매 오픈(티켓 캘린더 기준, 선예매/일반 구분은 예매처 확인 필요). 크리스마스 연휴 공연이라 부모님 효도 선물로도 좋아요",
+      link: "https://ticketmate.kr/ko/concerts/0d92cda0-8fb1-4cd2-afc4-8f60db48a4f7", urgent: true, tags: { culture: 2 } },
+    { id: "concert-taeyeon-fly-seoul-2027", kind: "concert", emoji: "🦋",
+      title: "TAEYEON CONCERT – F.L.Y. in Seoul", venue: "올림픽공원 KSPO DOME", region: "송파·잠실권",
+      dateRange: "2027-01-15 ~ 2027-01-17", bookingOpensOn: "2026-12-03", expiresOn: "2026-12-03",
+      summary: "태연 7번째 단독 콘서트 — 콘서트픽 기준 팬클럽 선예매 12/1·12/2 20:00, 일반예매 12/3(목) 20:00 멜론티켓. 공식 공지로 최종 확인 필요. 공연 1/15 19시, 1/16·17 17시",
+      link: "https://concertpick.com/concert/taeyeon-concert-f-l-y-in-seoul/", urgent: true, tags: { culture: 2, activity: 1 } },
     { id: "concert-theboyz-zeneration3-2026", kind: "concert", emoji: "💫",
       title: "THE BOYZ CONCERT : ZENERATION Ⅲ", venue: "올림픽공원 KSPO DOME", region: "송파·잠실권",
       dateRange: "2026-12-24 ~ 2026-12-27", bookingOpensOn: "2026-11-25", expiresOn: "2026-11-25",
