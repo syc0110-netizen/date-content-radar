@@ -1836,13 +1836,6 @@
 
   // ---------- couple matching: restaurant pool (specific real venues, web-researched) ----------
   var RESTAURANT_POOL = [
-    { id: "bukchon-hanjeongsik", kind: "restaurant", category: "북촌한정식", region: "종로·중구권", emoji: "🍚",
-      title: "목석정", tagline: "한옥 골목의 한식 코스 다이닝",
-      desc: "삼청동 팔판길 골목의 100% 예약제 한식 코스 다이닝. 한입거리부터 솥밥, 디저트까지 이어지는 코스 흐름이 정갈해요.",
-      menu: ["점심 코스 — 한입거리·날것·온기·솥밥·맺음 순 구성", "저녁 코스 — 더 풍성한 구성"],
-      hashtags: ["#삼청동", "#한정식", "#코스요리"], meta: { mealType: "점심~저녁", priceRange: "1인 5~7만원", reservation: "예약 필수(캐치테이블)" },
-      sourceUrl: "https://www.diningcode.com/profile.php?rid=XrpHo457BNOL",
-      tags: { foodie: 2, culture: 2 } },
     { id: "itaewon-worldfood", kind: "restaurant", category: "이태원세계음식", region: "용산·이태원권", emoji: "🦞",
       title: "꾸띠자르당", tagline: "노천테라스에서 즐기는 프랑스식 부야베스",
       desc: "이태원의 프랑스 요리 전문점으로 부야베스가 대표 메뉴. 노천테라스 자리가 있어 날씨 좋은 날 야외석에서 즐기기 좋아요.",
@@ -1975,7 +1968,14 @@
       menu: ["토리파이탄 — 진한 닭 육수의 대표 메뉴(리뷰 기준 1.1만원)", "트러플 메뉴 — 리뷰 기준 1.2만원(정확한 메뉴명은 매장 확인 필요)"],
       hashtags: ["#후암동", "#라멘", "#토리파이탄"], meta: { mealType: "점심~저녁(영업시간 매장 확인 필요)", priceRange: "1인 1.1~1.5만원(리뷰 기준, 가격 변동 가능)", reservation: "웨이팅 있을 수 있음·예약 가능 여부 매장 확인 필요" },
       sourceUrl: "https://polle.com/place/2K0Hqk/%ED%9E%88%EC%9A%94%EB%A6%AC%20%EB%9D%BC%EB%A9%98",
-      tags: { foodie: 2, explorer: 1 } }
+      tags: { foodie: 2, explorer: 1 } },
+    { id: "daehakro-german-pub", kind: "restaurant", category: "대학로수제맥주펍", region: "종로·대학로권", emoji: "🍺",
+      title: "독일주택", tagline: "구옥을 고친 대학로 골목의 수제맥주 펍",
+      desc: "혜화역 인근 대명길 골목(종로구 대명1길 16-4 1층)에 있는 맥주 펍. 오래된 주택을 고쳐 한옥 느낌이 남아 있는 공간에서 소시지 플레이트에 수제·수입 맥주를 곁들이는 구성이라, 연극 한 편 보고 나와 둘이 한잔하기 좋아요. 바깥 소음이 들린다는 후기도 있어요.",
+      menu: ["소세지 플레이트 — 둘이 나눠 먹기 좋은 메인(2.9만원)", "핸드앤몰트 상상 페일에일 9천원·델리리움 레드 1.3만원 — 맥주 라인업 일부", "애플파이와 아이스크림 — 디저트(1.2만원)"],
+      hashtags: ["#대학로", "#수제맥주", "#구옥펍"], meta: { mealType: "저녁(영업시간 매장 확인 필요)", priceRange: "2인 5~7만원(뽈레 메뉴 기준, 가격 변동 가능)", reservation: "네이버 예약 가능" },
+      sourceUrl: "https://polle.com/place/5FGSFy/%EB%8F%85%EC%9D%BC%EC%A3%BC%ED%83%9D",
+      tags: { alcohol: 2, culture: 1, explorer: 1 } }
   ];
   var RESTAURANT_BY_ID = {};
   RESTAURANT_POOL.forEach(function (item) { RESTAURANT_BY_ID[item.id] = item; });
@@ -2006,7 +2006,17 @@
       title: "독대(獨對): 안중근이 남긴 여덟 글자", venue: "국립고궁박물관 기획전시실", region: "종로·경복궁권",
       dateRange: "2026-10-27 ~ 2026-12-27", bookingOpensOn: null, expiresOn: "2026-12-27",
       summary: "안중근 의사의 유묵 '만국공법불여대포'를 중심으로 한 무료 특별전 — 12/27(일) 관람 마감(일부 자료는 장소를 다르게 적고 있어 방문 전 박물관 누리집 확인 권장). 경복궁·서촌 산책과 묶기 좋아요",
-      link: "https://weekly.khan.co.kr/article/202611020600071", urgent: false, tags: { culture: 2, healer: 1 } }
+      link: "https://weekly.khan.co.kr/article/202611020600071", urgent: true, tags: { culture: 2, healer: 1 } },
+    { id: "concert-kazumi-tateishi-xmas-gangdong-2026", kind: "concert", emoji: "🎄",
+      title: "카즈미 타테이시 트리오 내한공연 — 크리스마스, 재즈를 만나다 (서울)", venue: "강동아트센터 대극장 한강", region: "강동·천호권",
+      dateRange: "2026-12-24", bookingOpensOn: null, expiresOn: "2026-12-24",
+      summary: "크리스마스이브 재즈 트리오 공연 — 12/24(목) 19:30 단 1회, NOL 티켓 예매 중. VIP 8.8만·R 7.7만·S 6.6만·A 5.5만원(할인·잔여석은 예매처 확인). 연인과 이브 저녁 일정으로 좋아요",
+      link: "https://nol.yanolja.com/ticket/products/26010350", urgent: true, tags: { culture: 2, healer: 1 } },
+    { id: "exhibition-spacek-kaws-2026", kind: "exhibition", emoji: "🧸",
+      title: "KAWS: FRIENDS AND NEIGHBORS (카우스 개인전)", venue: "스페이스K 서울(강서구 마곡)", region: "강서·마곡권",
+      dateRange: "2026-07-23 ~ 2026-12-27", bookingOpensOn: null, expiresOn: "2026-12-27",
+      summary: "카우스의 국내 첫 미술관 개인전 — 회화·조각 20여 점. 12/27(일) 관람 마감, 성인 8천원(보도 기준), 네이버 예약·현장 관람 모두 가능. 마곡 서울식물원 산책과 묶기 좋아요",
+      link: "https://m.seoul.co.kr/news/2026/07/21/20260721500276", urgent: true, tags: { culture: 2, popup: 2 } }
   ];
 
   // ---------- couple matching: shared scoring/picking helper (courses + restaurants) ----------
